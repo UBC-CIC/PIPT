@@ -22,7 +22,7 @@
     "typescript": "~5.4.5"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.146.0",
+    "aws-cdk-lib": "^2.278.0",
     "constructs": "^10.0.0",
     "poetry": "^0.6.29",
     "source-map-support": "^0.5.21",
