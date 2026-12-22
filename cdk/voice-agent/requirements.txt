@@ -27,7 +27,7 @@ aws-sdk-signers==0.1.0
     # via smithy-aws-core
 awscrt==0.34.1
     # via smithy-http
-bedrock-agentcore==1.15.0
+bedrock-agentcore==1.18.1
     # via -r requirements.in
 boto3==1.43.36
     # via
@@ -118,7 +118,7 @@ numpy==2.5.0
     #   langchain-community
     #   langchain-postgres
     #   pgvector
-orjson==3.11.9
+orjson==3.13.0
     # via langsmith
 packaging==26.2
     # via

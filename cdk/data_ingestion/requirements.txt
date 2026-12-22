@@ -125,7 +125,7 @@ numpy==2.5.0
     #   langchain-community
     #   langchain-postgres
     #   pgvector
-orjson==3.11.9
+orjson==3.13.0
     # via
     #   langgraph-sdk
     #   langsmith
